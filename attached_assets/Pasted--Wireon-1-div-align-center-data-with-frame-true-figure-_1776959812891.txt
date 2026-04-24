@@ -1,0 +1,146 @@
+# Wireon | 1 сезон
+
+### Начало - Сектор С
+
+<div align="center" data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2Fz1WVe3rbEn5H4kzEtwu2%2Fimage.png?alt=media&#x26;token=4201e119-de08-4e1c-920a-597e023126dd" alt=""><figcaption></figcaption></figure></div>
+
+В начале сезона на спавне был обнаружен исследователь, отправившийся на северо-запад в поисках чего-то, слухи о чём лично слышал. В результате поисков в этом направлении была найдена заброшенная обсерватория. Из уцелевших дневников сотрудников выяснилось, что объект является лишь частью сети комплексов, занимавшихся изучением и стабилизацией энергии.\
+\
+Фото Сектора С - Обсерватория
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FufI07ouz22Px3PLfg5FW%2Fimage.png?alt=media&#x26;token=8f085599-c54e-4950-8458-5e3c58fc3fb9" alt=""><figcaption></figcaption></figure></div>
+
+#### И тогда начались исследования
+
+Исследовательская группа предприняла попытку самостоятельной дешифровки найденных карт. После серии неудачных тестов был получен сложный шифр, который не удалось разгадать, а связь с основным персонажем, Уникумом - на время прервалась.
+\
+Из изученных документов стало известно о существовании различных секторов и главного корпуса. Основная цель миссии - выяснить причины запустения объектов и местонахождение людей.
+\
+Позже Уникум был обнаружен в обустроенном штабе, где с помощью радиосигналов ему удалось отследить местоположение Корпуса Б. После этапа подготовки экспедиция выдвинулась к указанным координатам.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2F7PzRp8mfOMJ8skXXshyE%2FDiscord_NPw1pNiTOd.jpg?alt=media&#x26;token=3e4377e2-db91-4a10-8cd9-e49fa756daba" alt=""><figcaption></figcaption></figure></div>
+
+### Расследование - Сектор Б
+
+*
+
+```
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FfEcDiFWkUmijSaTb2SKA%2FDiscord_NZds1hn216.jpg?alt=media&#x26;token=13f5f17e-ae7d-4a6e-8575-426ddbb6eadf" alt=""><figcaption></figcaption></figure></div>
+```
+
+* Исследователи обнаружили массивное заброшенное здание, которое на первый взгляд казалось пустым и незначимым.
+* Основной вход в комплекс был заблокирован, поэтому единственным путем внутрь стала лифтовая шахта.
+* Спустившись по цепям на нижние уровни, игроки осознали реальный масштаб объекта и подтвердили его важность для дальнейшего расследования.\
+  \
+  Несколько фото с корпуса: (не показаны такие отсеки как архив, комната управления (с рабочими компьтерами)верхняя часть и т.п.)
+
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td>Комната с Экспериментальными разработками </td><td><a href="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FslS1bJfp3qVtNaaqVHby%2FDiscord_d9dIiBOoxq.jpg?alt=media&#x26;token=48d77a21-814c-4254-ae55-35ba9e469a12">Discord_d9dIiBOoxq.jpg</a></td></tr><tr><td>Центральный реактор Сектора</td><td><a href="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FHYLmfXlpNh5TJZKHXuFa%2FDiscord_xWxWboVzO8.jpg?alt=media&#x26;token=64b0ae90-93e5-4f3b-8f5a-b78e08e78eee">Discord_xWxWboVzO8.jpg</a></td></tr><tr><td>Холл, все развилки и вход</td><td><a href="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FXI607KRGjLfc6KszdWTS%2FDiscord_qpoS0Kc0N2.jpg?alt=media&#x26;token=d8ca2186-07d3-49a4-aa9d-62f28154c6b0">Discord_qpoS0Kc0N2.jpg</a></td></tr></tbody></table>
+
+### Сектор Б - Запуск систем
+
+* Для доступа к архивам игрокам потребовалось восстановить электроснабжение комплекса и запустить компьютеры.
+* В процессе восстановления был устранен ряд критических поломок, включая настройку стабилизаторов напряжения и ремонт узлов в лифтовых шахтах.
+* Основной генератор вышел из строя почти сразу после запуска, из-за чего комплекс был переведен на питание от экспериментального ядра.
+* После длительной подготовки выяснилось, что замок двери в архивы окончательно заклинило, а спустя несколько дней экспериментальное ядро сдетонировало, что привело к разрушению части корпуса.
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2F3Jk4kf9PokamVd4vQBQy%2FDiscord_nkBzVDDBPo.jpg?alt=media&#x26;token=6c8cdfbf-f740-46c0-8b62-3eb4f419dad0" alt=""><figcaption></figcaption></figure></div>
+
+### Сектор Б: Последствия взрыва
+
+* После детонации ядра корпус стал радиоактивным, что вынудило игроков разработать и использовать защитные костюмы для дальнейшего изучения объекта.
+* Взрывная волна выбила заклинившие двери в архивы, открыв доступ к ранее заблокированным данным.
+* Перед переходом к архивам игроки смогли повысить уровень своих карт доступа в центральной комнате управления Сектора Б.
+* На тот момент основная группа исследователей отправилась вглубь архивов для поиска уцелевших документов.
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2Fv562nG0gfK4TFuaQFfPu%2Fimage.png?alt=media&#x26;token=dbf9c0ab-c246-4311-966f-01b045bb3a4c" alt=""><figcaption></figcaption></figure></div>
+
+### Поиск Корпуса А
+
+* Из найденных в архиве данных удалось получить новые сведения о Корпусе А, однако их оказалось недостаточно для точного определения координат.
+* В документах упоминалась сеть радиовышек, связывающая главный объект с остальными секторами.
+* Для перехвата сигналов и поиска пути к Корпусу А игроки возвели собственную радиовышку, которая должна помочь в обнаружении главной цели.
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2F3rAraYv3FpiSXCgRs92k%2Fimage.png?alt=media&#x26;token=5b71aeb3-03bf-4897-9613-7293780a178a" alt=""><figcaption></figcaption></figure></div>
+
+### Корпус А - Здесь?
+
+* После недели поисков и прохождения через четыре промежуточные сюжетные локации (радиовышки), игроки смогли запеленговать нужный сигнал.
+* В результате экспедиции был наконец обнаружен Главный корпус — центральный объект всей сети.
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FcdLsNMXC0BsNfD1XiZQr%2Fimage.png?alt=media&#x26;token=d417786a-cd34-4b4a-a168-e2305c481550" alt=""><figcaption></figcaption></figure></div>
+
+### **Корпус А: Главный объект**
+
+После долгих поисков в заснеженных высокогорьях экспедиция наконец достигла цели. Корпус А оказался огромным заснеженным комплексом, скрывающим в себе передовые технологии. Даже само проникновение внутрь стало испытанием: на дешифровку и открытие входных ворот у игроков ушло несколько часов реального времени.
+\
+Внутри комплекс поразил своими масштабами. Из-за гигантских размеров и строгой планировки игроки регулярно сбивались с пути. Весь процесс исследования занял около недели и был разделен на три ключевых этапа:
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FeAUzIlbFxVrxnx6efgJi%2Fimage.png?alt=media&#x26;token=b0321f51-3b44-46fb-9953-a803c1673a3f" alt=""><figcaption></figcaption></figure></div>
+
+**1 этаж: Административно-жилой сектор**\
+Здесь располагались офисы, столовая, алхимические лаборатории и зоны с повышенным уровнем секретности: серверная, радиоотсек и кабинеты руководства. Игрокам пришлось пошагово восстанавливать доступ к системам, разбираться с последствиями локальных аварий и искать пропуски. Только на то, чтобы пробиться к лифтам на второй этаж, ушло более 7 часов непрерывной работы.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2F5zJ4da6XxOVcQwkcfmn0%2Fimage.png?alt=media&#x26;token=6b725c0d-ebe6-4aeb-abe4-f6d9082c5234" alt=""><figcaption></figcaption></figure></div>
+
+**2 этаж: Архивы и системы жизнеобеспечения**\
+Проход на этот уровень был заблокирован экстремально низкими температурами. Экспедицию пришлось приостановить на сутки, пока игроки не нашли чертежи и не скрафтили специальные утепленные радиационные костюмы.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2Fmb384iLrWbUHejHWU256%2Fimage.png?alt=media&#x26;token=2f94ae19-3f44-45d0-a43a-1d0360e3ff87" alt=""><figcaption></figcaption></figure></div>
+
+* **Задачи:** Ремонт системы охлаждения и полная инвентаризация архивов.
+* **Находка:** Среди сотен документов была найдена уникальная книга с письмом, адресованным лично Уникуму от его старого друга. В ней лежала ключ-карта наивысшего — «черного» — уровня доступа. Письмо призывало Уникума закончить некое «общее дело», спрятанное на самом нижнем ярусе.
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FCPyfFQ2QmukiYx0brWRC%2Fimage.png?alt=media&#x26;token=8cbe33aa-b862-4523-8bc2-296bad8fbe22" alt=""><figcaption></figcaption></figure></div>
+
+  <div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FM3Ox1rr791UNt8iYlpbS%2Fimage.png?alt=media&#x26;token=86cb719f-18f1-40dc-a4c6-1157383b225f" alt=""><figcaption></figcaption></figure></div>
+
+**3 этаж: Исследовательский центр**\
+Финальная точка маршрута, где корпорация проводила эксперименты с частицами. Пробившись через последние заслоны с помощью черной карты, игроки обнаружили венец разработок комплекса — действующую установку Портала.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FJpCWkB0bm8OTDcTRCgvE%2Fimage.png?alt=media&#x26;token=e7d57263-db9d-43dd-a6b2-6e9f37c9326d" alt=""><figcaption></figcaption></figure></div>
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FDUbgDxxTR3e99pafxOwC%2Fimage.png?alt=media&#x26;token=b6ea4b83-9811-4852-835f-476d909a9c15" alt=""><figcaption></figcaption></figure></div>
+
+### **Финал 1 сезона: Проект «Паутина 137»**
+
+Спустя несколько дней работы на третьем этаже игроки запустили проект «Паутина 137». Между двумя массивными поршнями начала скапливаться колоссальная энергия, что привело к автоматической активации протокола безопасности «Выход есть». Многотонные двери исследовательского отсека герметично закрылись, чтобы изолировать потенциальную угрозу из портала от внешнего мира.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FEE68KJzYbxhuNKGUxoRM%2Fimage.png?alt=media&#x26;token=3a948db1-7e17-4660-8d05-85447fe16304" alt=""><figcaption></figcaption></figure></div>
+
+В этот критический момент в зале управления появился Уникум. В ходе своего пятиминутного монолога он раскрыл истинные мотивы:
+
+* **Использование игроков:** Уникум признался, что использовал игркоов исключительно для поиска и активации портала, хоть игроки его точно также использовали.
+* **История вируса:** Ранее портал уже был открыт, что привело к глобальной катастрофе - вирус, к которому у землян не было иммунитета, уничтожил большую часть человечества.
+* **Трагедия персонажа:** Из-за случайного повреждения защитного костюма во время тестов (кто-то из игроков задел его у рабочего места), Уникум получил смертельную дозу радиации.
+
+Заявив, что больше не видит смысла в своем существовании и что «последствия есть всегда», Уникум прыгнул в работающий портал вместе со взрывчаткой. Мощный взрыв дестабилизировал установку, которая затянула всех присутствующих игроков в неизвестность. Сезон завершился перемещением персонажей в полную темноту.
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FkyyivTMFFeq4VSDQMHGT%2Fimage.png?alt=media&#x26;token=ef804940-5637-4952-9deb-08e211098a93" alt=""><figcaption></figcaption></figure></div>
+
+### **Техническое примечание**
+
+Стоит отметить, что техническая сторона сезона была крайне насыщена уникальными решениями. К сожалению, из-за отсутствия качественных записей процесса прохождения и работы систем, мы не можем прикрепить видеодемонстрацию этих механик. Также учтите, что данное описание охватывает лишь 10–20% реального геймплея - большинство событий и нюансов сжато для удобства чтения. На самом сервере объем контента, проработка механик и накал эмоций были в разы масштабнее. В том числе локации - это нечто.
+
+***
+
+<br>
+
+\ <br>
+
+
+---
+
+# Agent Instructions: Querying This Documentation
+
+If you need additional information that is not directly available in this page, you can query the documentation dynamically by asking a question.
+
+Perform an HTTP GET request on the current page URL with the `ask` query parameter:
+
+```
+GET https://wireon.gitbook.io/wireon-1/syuzhet/wireon-or-1-sezon.md?ask=<question>
+```
+
+The question should be specific, self-contained, and written in natural language.
+The response will contain a direct answer to the question and relevant excerpts and sources from the documentation.
+
+Use this mechanism when the answer is not explicitly present in the current page, you need clarification or additional context, or you want to retrieve related documentation sections.

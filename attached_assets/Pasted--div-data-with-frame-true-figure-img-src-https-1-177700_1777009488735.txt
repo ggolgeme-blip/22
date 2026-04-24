@@ -1,0 +1,35 @@
+# Крафты
+
+#### Крафт цветущего аметиста
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FNKITLzCjRXk3KqGKPr8J%2FDiscord_PL2qFsigUs.png?alt=media&#x26;token=65bb061f-bad2-4059-ba9e-98b5a7d2d4ab" alt=""><figcaption></figcaption></figure></div>
+
+#### Крафт аметиста
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FaLe2iaF5189r18IX4XXJ%2FDiscord_9ZFaDekT60.png?alt=media&#x26;token=2f940430-2edb-4c2a-b06a-208c2c28e544" alt=""><figcaption></figcaption></figure></div>
+
+#### Крафт чёрного красителя
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FLLc2nd1nuRoGP5XtZ8bi%2FDiscord_KEEZMbl04f.png?alt=media&#x26;token=19ae5c04-6aef-4b0e-814c-bb934e69d4c9" alt=""><figcaption></figcaption></figure></div>
+
+#### Крафт блоков света
+
+<div data-with-frame="true"><figure><img src="https://1495267386-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FOf3nSjZaZ1Fms19HIHhe%2Fuploads%2FIpVavFok3nGbEBxniapl%2FDiscord_A4nqGr0JWU.png?alt=media&#x26;token=1ba1863b-f7e3-4a76-bad1-bec06b187ad0" alt=""><figcaption></figcaption></figure></div>
+
+
+---
+
+# Agent Instructions: Querying This Documentation
+
+If you need additional information that is not directly available in this page, you can query the documentation dynamically by asking a question.
+
+Perform an HTTP GET request on the current page URL with the `ask` query parameter:
+
+```
+GET https://wireon.gitbook.io/wireon-1/mekhaniki/krafty.md?ask=<question>
+```
+
+The question should be specific, self-contained, and written in natural language.
+The response will contain a direct answer to the question and relevant excerpts and sources from the documentation.
+
+Use this mechanism when the answer is not explicitly present in the current page, you need clarification or additional context, or you want to retrieve related documentation sections.
